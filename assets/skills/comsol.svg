@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="111" height="34" viewBox="0 0 111 34" role="img" aria-label="COMSOL">
+  <rect x=".5" y=".5" width="110" height="33" rx="7" fill="#151b30" stroke="#3d4865"/>
+  <path d="M11 10h17v15H11z M14 14h11m-11 4h11m-11 4h6" fill="none" stroke="#febdda" stroke-width="1.5"/>
+  <text x="36" y="22" fill="#eff2ff" font-family="system-ui, PingFang SC, sans-serif" font-size="13" font-weight="600">COMSOL</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="282" viewBox="0 0 800 282" role="img" aria-labelledby="title description">
+  <title id="title">Primary languages in public repositories</title>
+  <desc id="description">Python 5, JavaScript 2, C# 1, HTML 1, Jupyter Notebook 1</desc>
+  <rect x="1" y="1" width="798" height="280" rx="15" fill="#151b30" stroke="#424e73" stroke-width="2"/>
+  <rect x="28" y="27" width="21" height="4" rx="2" fill="#89edd6"/>
+  <rect x="54" y="27" width="5" height="4" rx="2" fill="#b49aff"/>
+  <g fill="#edf0ff" font-family="system-ui, sans-serif">
+    <text x="28" y="64" font-size="25" font-weight="700">Primary languages in public repositories</text>
+    <text x="28" y="102" font-size="21">Python</text>
+    <rect x="258" y="88" width="450" height="10" rx="5" fill="#29324e"/>
+    <rect x="258" y="88" width="450" height="10" rx="5" fill="#ab9bff"/>
+    <text x="758" y="102" text-anchor="end" font-size="21">5</text>
+    <text x="28" y="135" font-size="21">JavaScript</text>
+    <rect x="258" y="121" width="450" height="10" rx="5" fill="#29324e"/>
+    <rect x="258" y="121" width="180" height="10" rx="5" fill="#ab9bff"/>
+    <text x="758" y="135" text-anchor="end" font-size="21">2</text>
+    <text x="28" y="168" font-size="21">C#</text>
+    <rect x="258" y="154" width="450" height="10" rx="5" fill="#29324e"/>
+    <rect x="258" y="154" width="90" height="10" rx="5" fill="#ab9bff"/>
+    <text x="758" y="168" text-anchor="end" font-size="21">1</text>
+    <text x="28" y="201" font-size="21">HTML</text>
+    <rect x="258" y="187" width="450" height="10" rx="5" fill="#29324e"/>
+    <rect x="258" y="187" width="90" height="10" rx="5" fill="#ab9bff"/>
+    <text x="758" y="201" text-anchor="end" font-size="21">1</text>
+    <text x="28" y="234" font-size="21">Jupyter Notebook</text>
+    <rect x="258" y="220" width="450" height="10" rx="5" fill="#29324e"/>
+    <rect x="258" y="220" width="90" height="10" rx="5" fill="#ab9bff"/>
+    <text x="758" y="234" text-anchor="end" font-size="21">1</text>
+    <text x="28" y="264" font-size="16" fill="#b6c0dd">Public GitHub data · 2026-12-05 UTC</text>
+  </g>
+</svg>

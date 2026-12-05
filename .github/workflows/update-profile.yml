@@ -1,0 +1,40 @@
+name: Update profile cards and contribution snake
+
+on:
+  schedule:
+    - cron: "24 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - name: Generate cards from public GitHub data
+        run: node scripts/generate-cards.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Generate the contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?palette=github-light&color_snake=#6234b4&color_dots=#eae7f5,#d8c8fa,#b79aef,#9372de,#6746b8
+            assets/snake-dark.svg?palette=github-dark&color_snake=#80f2da&color_dots=#1f2740,#343a6b,#5153a1,#7667d4,#b69fff
+      - name: Commit updated profile assets
+        run: |
+          git add assets/github-stats.svg assets/github-languages.svg assets/repos assets/snake.svg assets/snake-dark.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh profile cards and contribution snake'
+          git push

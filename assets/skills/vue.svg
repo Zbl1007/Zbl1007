@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="97" height="34" viewBox="0 0 97 34" role="img" aria-label="Vue 3">
+  <rect x=".5" y=".5" width="96" height="33" rx="7" fill="#151b30" stroke="#3d4865"/>
+  <path d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z" transform="translate(11 8) scale(.75)" fill="#83e1be"/>
+  <text x="36" y="22" fill="#eff2ff" font-family="system-ui, PingFang SC, sans-serif" font-size="13" font-weight="600">Vue 3</text>
+</svg>
